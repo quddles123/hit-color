@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.custom.hitcolor.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["EquipmentLayerRendererMixin", "OverlayTextureAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

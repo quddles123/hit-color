@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "customhitcolor",
+  "version": "${version}",
+  "name": "Custom HitColor",
+  "description": "Pick your own hit flash colour for entities and armor.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.custom.hitcolor.HitColorClient"] },
+  "mixins": ["customhitcolor.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
